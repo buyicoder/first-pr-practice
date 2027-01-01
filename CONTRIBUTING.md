@@ -23,7 +23,7 @@
    git push -u origin add-你的用户名
    ```
 6. 在 GitHub 上打开你的 fork，点击 **Compare & pull request**，填写 PR 标题（如 "Add 你的用户名 to contributors"），提交 PR。
-
+- [virexan](https://github.com/virexan)
 ## 自动检查说明
 
 每个 PR 都会自动运行「Validate PR」工作流，检查：
